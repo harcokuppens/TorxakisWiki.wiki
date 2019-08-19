@@ -16,7 +16,7 @@
 
 ## Syntax[¶](#Syntax)
 
-
+convert html table to markdown 
 
 |                       |                                                                                  |
 | --------------------- | -------------------------------------------------------------------------------- |
@@ -34,6 +34,11 @@
 | funcName              | [SmallId](https://github.com/harcokuppens/TorxakisWiki/wiki/SmallId)          |
 | funcName              | [SmallId](https://github.com/harcokuppens/Torxakissfdsf)          |
 | typeName              | [CapsId](CapsId)        
+
+
+## Syntax[¶](#Syntax)
+
+try fixing within html table
 
 <table>
 
