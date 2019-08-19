@@ -35,7 +35,7 @@
 <td>funcName  
 </td>
 
-<td>[SmallId](https://github.com/harcokuppens/TorxakisWiki/SmallId)  
+<td>[SmallId](https://github.com/harcokuppens/TorxakisWiki/SmallId.md)  
 </td>
 
 </tr>
@@ -45,7 +45,7 @@
 <td>funcName  
 </td>
 
-<td>[SmallId](https://github.com/harcokuppens/TorxakisWiki/wiki/)  
+<td>[SmallId](https://github.com/harcokuppens/TorxakisWiki/wiki/SmallId)  
 </td>
 
 </tr>
