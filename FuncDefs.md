@@ -151,6 +151,17 @@
 </td>
 
 </tr>
+
+
+<td>typeName  
+</td>
+
+<td>
+<a href="CapsId">CapsId</a>  
+</td>
+
+</tr>
+
 </tbody>
 
 </table>
