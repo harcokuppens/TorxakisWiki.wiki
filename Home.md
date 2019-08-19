@@ -92,6 +92,16 @@ Welcome to the TorxakisWiki wiki!
 
 </tr>
 
+
+<tr>
+
+<td>typeName  
+</td>
+
+<td>[CapsId](CapsId)  
+</td>
+
+</tr>
 </tbody>
 
 </table>
