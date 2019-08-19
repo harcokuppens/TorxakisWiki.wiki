@@ -48,7 +48,7 @@ Welcome to the TorxakisWiki wiki!
 <td>funcName  
 </td>
 
-<td>[SmallId](https://github.com/harcokuppens/TorxakisWiki/wiki/Home)  
+<td>[SmallId](https://github.com/harcokuppens/TorxakisWiki/wiki/)  
 </td>
 
 </tr>
