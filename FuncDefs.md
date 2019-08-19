@@ -26,7 +26,8 @@
 | varsDeclaration       | neVarNameList "::" typeName                                                      |
 | neVarNameList         | varName ("," varName )\*                                                         |
 | funcName              | [SmallId](./SmallId.md)                                                        |
-| varName               | [[SmallId|SmallId]]                                                          |
+| varName               | [[SmallId|SmallId]]                                                           |
+| varName               | [[SmallId|SmallId.md]]                                                           |
 | typeName              | [CapsId](CapsId.md)                                                            |
 | funcName              | [SmallId](https://github.com/harcokuppens/TorxakisWiki/SmallId.md)             |
 | funcName              | [SmallId](https://github.com/harcokuppens/TorxakisWiki/wiki/SmallId.md)        |
