@@ -1,5 +1,16 @@
 Welcome to the TorxakisWiki wiki!
 
+
+[SmallId](./SmallId.md)  
+<br>
+[[SmallId|SmallId]]  
+<br>
+[CapsId](CapsId.md)  
+<br>
+[CapsId](CapsId)  
+
+
+
 <a name="Function-Defintions"></a>
 
 # Function Defintions[¶](#Function-Defintions)
