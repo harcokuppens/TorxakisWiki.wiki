@@ -16,6 +16,22 @@
 
 ## Syntax[¶](#Syntax)
 
+
+
+|                       |                                                                                  |
+| --------------------- | -------------------------------------------------------------------------------- |
+| funcDefs              | "FUNCDEF" funcDef (";" funcDef)\* "ENDDEF"                                       |
+| funcDef               | funcName "(" neVarsDeclarationList? ")" "::" typeName "::=" \[valExpr\](ValExpr) |
+| neVarsDeclarationList | varsDeclaration (";" varsDeclaration )\*                                         |
+| varsDeclaration       | neVarNameList "::" typeName                                                      |
+| neVarNameList         | varName ("," varName )\*                                                         |
+| funcName              | [SmallId](./SmallId.md)                                                        |
+| varName               | [[SmallId|SmallId]]                                                          |
+| typeName              | [CapsId](CapsId.md)                                                            |
+| funcName              | [SmallId](https://github.com/harcokuppens/TorxakisWiki/SmallId.md)             |
+| funcName              | [SmallId](https://github.com/harcokuppens/TorxakisWiki/wiki/SmallId.md)        |
+| typeName              | [CapsId](CapsId)        
+
 <table>
 
 <tbody>
