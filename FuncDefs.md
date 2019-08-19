@@ -127,7 +127,8 @@
 <td>typeName  
 </td>
 
-<td>[CapsId](CapsId)  
+<td>
+[CapsId](CapsId)  
 </td>
 
 </tr>
