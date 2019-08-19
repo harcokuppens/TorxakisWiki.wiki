@@ -30,6 +30,8 @@
 | typeName              | [CapsId](CapsId.md)                                                            |
 | funcName              | [SmallId](https://github.com/harcokuppens/TorxakisWiki/SmallId.md)             |
 | funcName              | [SmallId](https://github.com/harcokuppens/TorxakisWiki/wiki/SmallId.md)        |
+| funcName              | [SmallId](https://github.com/harcokuppens/TorxakisWiki/wiki/SmallId)          |
+| funcName              | [SmallId](https://github.com/harcokuppens/Torxakissfdsf)          |
 | typeName              | [CapsId](CapsId)        
 
 <table>
